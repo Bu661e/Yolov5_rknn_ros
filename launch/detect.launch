@@ -1,0 +1,8 @@
+<launch>
+
+
+  <include file="$(find usb_cam)/launch/usb_cam-test.launch" > </include> 
+
+  <node name="object_detect_node" pkg="yolov5_rknn_ros" type="yolov5_detect.py" output="screen"></node>
+
+</launch>
